@@ -84,7 +84,7 @@ Or:
 
 This will create a docker image containing both the datasette application and the specified SQLite database files. It will then deploy that image to Heroku or Cloud Run and give you a URL to access the resulting website and API.
 
-0x8B60cC7C769fF178413b751bFf3E9989491cAa2B
+0x9d4Ea896A47E66f55c33e933fA2985b3b525be32
 
 See [Publishing data](https://docs.datasette.io/en/stable/publish.html) in the documentation for more details.
 
